@@ -1,45 +1,46 @@
-abstract class Conta {
-  private _titular: string;
-  private _saldo: number;
+import conta from "./Conta.js";
 
-  constructor(_titular: string, _saldoInicial: number) {
-    this._titular = _titular;
-    this._saldo = _saldoInicial;
-  }
-
-  public getTitular(): string {
-    return this._titular;
-  }
-  public setTitular(_novoTitular: string) {
-    this._titular = _novoTitular;
-  }
-  public getSaldo(): number {
-    return this.saldo;
-  }
-  public setSaldo(_valor: number): void {
-    this.saldo = _valor;
-  }
-
-  public depositar(_valor: number): void {
-    this.saldo += _valor;
-  }
-
-  public sacar(_valor: number): void {
-    if (_valor > this.saldo) {
-    } else {
-      this._saldo -= _valor;
+  abstract class Conta {
+    private titular: string;
+    private saldo: number;
+    constructor(
+        _titular: string,
+        _saldoInicial: number,
+    ) {
+        this.titular = _titular;
+        this.saldo = _saldoInicial;
     }
-  }
 
-  public get saldo(): number {
-    return this._saldo;
-  }
-  public set saldo(_novoSaldo: number) {
-    if (_novoSaldo >= 0) {
-      this._saldo = _novoSaldo;
-    } else {
+    public getTitular(): string {
+        return this.titular;
     }
-  }
+
+    public setTitular(_titular: string): void {
+        this.titular = _titular;
+    }
+
+    public getSaldo(): number {
+        return this.saldo;
+    }
+
+    public setSaldo(_saldo: number): void {
+        this.saldo = _saldo;
+    }  
+
+    public depositar(_valor: number): void {
+        this.saldo = this.saldo + _valor;
+    }
+
+    public sacar(_valor: number): void {
+        if (_valor > this.saldo) {
+           console.log(`O saldo do cliente Felisberto Felis é de R$ ${this.getSaldo()}`);
+        }else{
+            this.saldo -= _valor;
+        }
+    }
+    
+    public recuperarSaldo(): number{
+        return this.saldo;
+    }
 }
-
-export default Conta; 
+export default Conta;
