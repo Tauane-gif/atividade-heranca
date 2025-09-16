@@ -1,0 +1,1 @@
+{"version":3,"file":"Contapoupanca.d.ts","sourceRoot":"","sources":["../src/Contapoupanca.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,MAAM,YAAY,CAAC;AAE/B,cAAM,QAAS,SAAQ,KAAK;IAC1B,OAAO,CAAC,cAAc,CAAS;gBAG7B,QAAQ,EAAE,MAAM,EAChB,aAAa,EAAE,MAAM,EACrB,eAAe,EAAE,MAAM;IAKlB,WAAW,IAAI,IAAI;CAI3B;AAED,eAAe,QAAQ,CAAC"}
